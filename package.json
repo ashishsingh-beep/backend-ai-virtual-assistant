@@ -1,0 +1,14 @@
+{
+  "name": "backend-node",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch ./src/index.js",
+    "build": "echo \"Add your build step (tsc/bundler)\"",
+    "start": "node ./dist/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
